@@ -1,0 +1,37 @@
+{
+  "name": "ghl-opportunities-cleanup",
+  "version": "1.0.0",
+  "description": "Safely delete all opportunities from GoHighLevel while preserving contacts, pipelines, and stages",
+  "main": "delete-opportunities.js",
+  "scripts": {
+    "start": "node delete-opportunities.js",
+    "test": "node test-batch-deletion.js",
+    "diagnose": "node diagnose-api.js"
+  },
+  "keywords": [
+    "gohighlevel",
+    "api",
+    "opportunities",
+    "cleanup",
+    "batch-deletion",
+    "crm"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ghl-opportunities-cleanup.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/ghl-opportunities-cleanup/issues"
+  },
+  "homepage": "https://github.com/yourusername/ghl-opportunities-cleanup#readme",
+  "dependencies": {},
+  "devDependencies": {},
+  "optionalDependencies": {
+    "dotenv": "^16.0.0"
+  }
+}
